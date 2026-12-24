@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>AI図解づくり動画台本</title>
+<meta name="claude:search" content="AIに授業用の図解を作らせる約4分の実演動画の台本。4年理科「水のすがた」の図解見本を1回目と2回目で切り替えて見比べ、そのまま使える指示文をコピーできる。水色の大きな図解が上にあり、下に時間割とせりふが並ぶ。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071c2b);--ink:light-dark(#0b2a3f,#e8f5fc);--sky:light-dark(#bfe6f7,#0e3a55);--red:light-dark(#c8321c,#ff9a82);--line:light-dark(#9ccbe0,#2b5c78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.7 "Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;overflow-x:clip}
+section,header{padding:clamp(24px,4vw,52px) max(5vw,16px)}section>*,header>*{max-width:1100px;margin-inline:auto}
+header,.sky{background:var(--sky)}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin-block:0 10px;font-weight:900}h2{font-size:clamp(23px,3vw,30px);line-height:1.3;margin-block:0 16px}h3{margin:0;font-size:18px}p{margin-block:0 14px}
+figure{margin-block:18px 0}.scroll{overflow-x:auto;border-radius:14px}svg{display:block;width:100%;min-width:640px;height:auto}figcaption{margin-top:10px}
+button{font:inherit;font-weight:700;min-height:44px;padding:6px 18px;border-radius:22px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;margin:0 6px 6px 0}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+ol{list-style:none;padding:0;margin-block:0}ol li{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.3fr);gap:6px 24px;padding:16px 0;border-top:2px solid var(--line)}
+time{font-weight:900;font-size:19px;color:var(--red)}ol p{margin:0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:var(--bg);padding:18px;border-radius:12px;margin-block:10px 12px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}ul{padding-left:1.3em;margin-block:0}li{margin-bottom:6px}
+@media(max-width:700px){ol li{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><h1>AIに図解を作ってもらう（約4分の動画）</h1>
+<p>題材の提案は4年理科「水のすがた」。指示を2回入れるだけの構成です。見せ場は、できた図を教師が確かめて直させるところです。</p>
+<div><button id="b1" aria-pressed="false">1回目の見本</button><button id="b2" aria-pressed="true">2回目の見本（完成）</button></div>
+<figure><div class="scroll">
+<svg id="zu" viewBox="0 0 1200 675" role="img" aria-label="氷、水、水じょう気の変化と、湯気が水のつぶであることを示す図" font-family="'Zen Maru Gothic','Hiragino Maru Gothic ProN','Yu Gothic',sans-serif" font-weight="700" fill="#0b2a3f">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#3f9fd0"/><stop offset="1" stop-color="#2b84b8"/></linearGradient>
+<marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c8321c"/></marker>
+<marker id="c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1668a0"/></marker></defs>
+<rect width="1200" height="675" fill="#5fb8e0"/><rect y="475" width="1200" height="200" fill="#fff"/>
+<text x="600" y="72" font-size="46" font-weight="900" text-anchor="middle">水は、温度ですがたが変わる</text>
+<g><path d="M75 375l60-28 70 22v80l-68 26-62-24z" fill="#d9f3fd"/><path d="M75 375l62 24v76l-62-24z" fill="#b4e0f3"/><path d="M137 399l68-30v80l-68 26z" fill="#93cfe9"/>
+<path d="M175 385l52-24 60 20v70l-58 24-54-20z" fill="#e9f9ff"/><path d="M175 385l54 22v68l-54-20z" fill="#c3e8f7"/><path d="M229 407l58-26v70l-58 24z" fill="#a3d8ee"/>
+<path d="M122 305l50-22 58 18v64l-56 22-52-20z" fill="#f3fcff"/><path d="M122 305l52 20v62l-52-20z" fill="#cdedf9"/><path d="M174 325l56-24v64l-56 22z" fill="#aedcf0"/></g>
+<g><path d="M462 270h156l-14 205H476z" fill="#d6f1fb"/><path d="M467 335h146l-10 134H477z" fill="url(#g)"/><ellipse cx="540" cy="335" rx="73" ry="10" fill="#7cc6e8"/><path d="M480 285l9 170" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
+<g><path d="M816 372V300q0-62 64-62t64 62V372" fill="none" stroke="#3a4650" stroke-width="13"/><path d="M935 385l62-70 20 14-62 100z" fill="#c9971f"/><path d="M795 440q-6-130 85-130t85 130z" fill="#f2c037"/><path d="M905 314q62 20 60 126h-48q14-80-12-126z" fill="#d9a324"/><ellipse cx="880" cy="312" rx="40" ry="9" fill="#d9a324"/><circle cx="880" cy="298" r="10" fill="#3a4650"/>
+<path d="M828 475q-8-20 8-33 0 12 8 14 2-10 8-14 14 14 6 33zM868 475q-8-20 8-33 0 12 8 14 2-10 8-14 14 14 6 33zM908 475q-8-20 8-33 0 12 8 14 2-10 8-14 14 14 6 33z" fill="#e8452c"/><rect x="785" y="438" width="190" height="7" fill="#3a4650"/></g>
+<g fill="#fff" transform="translate(0 24)"><circle cx="1078" cy="262" r="27"/><circle cx="1108" cy="232" r="38"/><circle cx="1143" cy="204" r="34"/><circle cx="1130" cy="250" r="29"/></g>
+<g fill="none" stroke-width="9"><path d="M318 330h112" stroke="#c8321c" marker-end="url(#r)"/><path d="M430 400H318" stroke="#1668a0" marker-end="url(#c)"/><path d="M645 330h112" stroke="#c8321c" marker-end="url(#r)"/><path d="M757 400H645" stroke="#1668a0" marker-end="url(#c)"/></g>
+<g font-size="24" text-anchor="middle"><text x="372" y="272">0℃で</text><text x="372" y="306">とける</text><text x="372" y="440">こおる</text><text x="700" y="272">約100℃で</text><text x="700" y="306">ふっとう</text><text x="700" y="440">冷やす</text></g>
+<g text-anchor="middle"><g font-size="40" font-weight="900"><text x="185" y="535">氷</text><text x="540" y="535">水</text><text x="880" y="535">水じょう気</text></g><g font-size="27"><text x="185" y="577">固体</text><text x="540" y="577">えき体</text><text x="880" y="577">気体</text></g>
+<g font-size="22" font-weight="500"><text x="185" y="618">形が変わりにくい</text><text x="540" y="618">入れ物で形が変わる</text><text x="880" y="618">目に見えない</text></g></g>
+<g id="v2"><path d="M1030 305V400" stroke="#0b2a3f" stroke-width="3"/><circle cx="1030" cy="300" r="7" fill="#0b2a3f"/><rect x="992" y="378" width="200" height="82" rx="12" fill="#fff"/><g text-anchor="middle"><text x="1092" y="412" font-size="22">ここが水じょう気</text><text x="1092" y="443" font-size="20">気体・見えない</text>
+<path d="M1110 160v60" stroke="#0b2a3f" stroke-width="3"/><rect x="985" y="88" width="205" height="82" rx="12" fill="#ffe45c"/><text x="1087" y="122" font-size="24" font-weight="900">白いのは湯気</text><text x="1087" y="153" font-size="20">小さな水のつぶ</text></g></g>
+</svg></div><figcaption id="cap"></figcaption></figure></header>
+<section><h2>動画の流れ</h2><ol id="t"></ol></section>
+<section class="sky"><h2>そのまま使える指示文</h2><div class="two">
+<div><h3>1回目：作ってもらう</h3><pre id="p1">小学校4年生の理科「水のすがた」の図解を、1枚作ってください。
+
+・氷、水、水じょう気の3つを、左から右に並べる
+・水じょう気は、ふっとうしているやかんの絵で表す
+・「温める」変化は赤、「冷やす」変化は青の矢印にする
+・0℃と100℃を入れる
+・文字は短く、教室の後ろからも読める大きさにする
+・4年生までに習わない漢字は、ひらがなにする
+・横長の画面（16:9）に合わせ、SVGで作る</pre><button data-c="p1">1回目をコピー</button></div>
+<div><h3>2回目：直してもらう</h3><pre id="p2">やかんの絵を使って、「水じょう気」と「湯気」のちがいが分かるようにしてください。
+
+・注ぎ口のすぐ先の、何も見えないところが水じょう気（気体）
+・その先の白く見えるところが湯気（小さな水のつぶ＝えき体）
+
+ほかの部分は変えないでください。</pre><button data-c="p2">2回目をコピー</button></div></div></section>
+<section><div class="two"><div><h2>撮影の前に</h2><ul><li>AIの出力は毎回変わります。一度通して試し、うまくいった回を録画してください。</li><li>待ち時間は早送りにし、「早送り中」と字幕を入れます。</li><li>通知を切り、画面に児童名や校務のファイルが映らないようにします。</li><li>文字の大きさは、会場のスクリーンを想定してブラウザを125〜150％に拡大します。</li><li>SVGで作れないAIでは、最後の行を「画像で作る」に変えます。画像の場合は文字の誤りを特に確かめます。</li></ul></div>
+<div><h2>題材を変えるなら</h2><ul><li><b>5年社会「自動車ができるまで」</b><br>工程の順番を見せる図。確かめる点は工程の順と用語。</li><li><b>6年社会「三権分立」</b><br>関係を矢印で見せる図。中学校の先生にも伝わる。確かめる点は矢印の向き。</li></ul><p style="margin-top:14px">どちらも、1回目で作り、教科書と見比べ、2回目で直す流れは同じです。</p></div></div></section>
+<script>{
+const $=i=>document.getElementById(i);
+const T=[['0:00〜0:20','タイトルと完成した図','「授業で使う図解、作るのに時間がかかりませんか。今日はAIに頼んでみます。」'],
+['0:20〜1:00','1回目の指示文を貼り、要点を順に示す','「伝えるのは、学年、内容、見せ方の3つです。漢字の指定も入れておきます。」'],
+['1:00〜1:20','作成中の画面を早送り','「あとは待つだけです。」'],
+['1:20〜1:50','1回目の図を全画面で見せる','「図になりました。でも、このまま授業で使ってよいでしょうか。」'],
+['1:50〜2:20','やかんの白い部分を拡大し、3秒止める','「この白いもの、水じょう気でしょうか。……正解は湯気。小さな水のつぶです。子どもが間違えやすいところなので、図に入れてもらいます。」'],
+['2:20〜3:00','2回目の指示文を貼る。待ち時間は早送り','「直したいところを、言葉で伝えます。ほかは変えないで、と添えます。」'],
+['3:00〜3:30','1回目と2回目を並べて見せる','「つまずきに合った図になりました。」'],
+['3:30〜4:00','まとめの字幕：伝える・確かめる・直す','「AIが作り、教師が確かめる。まずは次の単元の1枚で試してみてください。」']];
+$('t').innerHTML=T.map(([a,b,c])=>`<li><time>${a}</time><p><b>${b}</b></p><p>${c}</p></li>`).join('');
+const show=n=>{$('v2').style.display=n==2?'':'none';$('b1').setAttribute('aria-pressed',n==1);$('b2').setAttribute('aria-pressed',n==2);$('cap').textContent=(n==2?'2回目：湯気と水じょう気のちがいが加わった図。':'1回目：3つのすがたは分かるが、白い湯気の説明がない図。')+'この台本用に作った見本で、実際の出力は異なります。'};
+$('b1').onclick=()=>show(1);$('b2').onclick=()=>show(2);show(2);
+document.querySelectorAll('[data-c]').forEach(b=>{const l=b.textContent;b.onclick=async()=>{try{await navigator.clipboard.writeText($(b.dataset.c).textContent);b.textContent='コピーしました'}catch{getSelection().selectAllChildren($(b.dataset.c));b.textContent='選択しました。コピーしてください'}setTimeout(()=>b.textContent=l,2500)}});
+}</script></body></html>
